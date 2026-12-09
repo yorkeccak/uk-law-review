@@ -5,3 +5,5 @@ tsconfig.tsbuildinfo
 .env*
 .vercel
 AGENTS.md
+docs
+
