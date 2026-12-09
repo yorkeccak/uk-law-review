@@ -1,0 +1,33 @@
+name: Dispute a Finding
+description: Challenge a finding with a counter-reading, saving provision, unapplied amendment, or case law.
+title: "[Dispute] "
+labels: ["review"]
+body:
+  - type: input
+    id: finding_id
+    attributes:
+      label: Finding ID
+      description: The 10-character ID from the finding URL (e.g. e668a7b840).
+      placeholder: e668a7b840
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Reason for dispute
+      options:
+        - Saved or modified by another provision / transitional order
+        - Unapplied amendment on legislation.gov.uk resolves it
+        - Already fixed before 9 December 2026
+        - Already publicly reported / known prior art
+        - Misreading of the statutory text
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: authority
+    attributes:
+      label: Primary Authority & Explanation
+      description: Cite the exact provision, SI, amendment paper, or case law with links where available.
+    validations:
+      required: true

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Live Audit Explorer
+    url: https://uk-law-review.vercel.app
+    about: Browse all 430 verified findings, live Parliamentary Bills, and methodology online.

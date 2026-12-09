@@ -1,0 +1,28 @@
+name: Report a Fix
+description: Flag that a finding has been fixed by a Bill amendment, amending SI/Act, or correction slip.
+title: "[Fixed] "
+labels: ["status-update"]
+body:
+  - type: input
+    id: finding_id
+    attributes:
+      label: Finding ID
+      description: The 10-character ID from the finding URL (e.g. e668a7b840).
+      placeholder: e668a7b840
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Official Source URL
+      description: Link to the tabled amendment, amending SI/Act, correction slip, or updated legislation.gov.uk page.
+      placeholder: https://www.legislation.gov.uk/...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details of the fix
+      description: Briefly explain what changed and when it took (or takes) effect.
+    validations:
+      required: true

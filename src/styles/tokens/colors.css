@@ -1,0 +1,104 @@
+/* Valyu Design System Color Tokens (light-first, near-monochrome editorial).
+   Warm-ink on white carries ~90% of surfaces; plum is the working accent;
+   citron is the single high-energy pop on dark surfaces. */
+:root {
+  /* Base neutrals (warm ink ramp) */
+  --ink: #17141a;
+  --ink-2: #1f1c24;
+  --slate: #36323b;
+  --body: #54525c;
+  --muted: #8c8a93;
+  --muted-2: #9a96a0;
+  --faint: #b3aeb8;
+  --faint-2: #c8c4cc;
+  --on-dark-soft: #cbc8d0;
+  --on-dark-mute: #8c8894;
+
+  /* Paper and surfaces */
+  --paper: #ffffff;
+  --surface-1: #fbfafb;
+  --surface-2: #f8f7f9;
+  --surface-3: #f7f6f8;
+  --surface-4: #f6f4f7;
+
+  /* Borders / hairlines */
+  --line: #e7e5ea;
+  --line-soft: #eeecf0;
+  --line-softer: #edeaef;
+  --line-plum: #e2dee5;
+
+  /* Plum (working brand colour) */
+  --plum: #5e3454;
+  --plum-deep: #3c1f35;
+  --plum-muted: #7d4a6f;
+  --plum-300: #cbb1c4;
+  --plum-200: #cdc6cf;
+  --plum-100: #e4dee6;
+  --plum-50: #f3ecf2;
+
+  /* Citron (single pop) */
+  --citron: #c7e04a;
+  --citron-ink: #2c3400;
+
+  /* Copper (restricted rare editorial accent) */
+  --copper: #8e4a28;
+  --copper-deep: #6e3a20;
+
+  /* Glass surfaces */
+  --glass-bg: rgba(255, 255, 255, 0.78);
+  --glass-bg-soft: rgba(255, 255, 255, 0.62);
+  --glass-border: rgba(23, 20, 26, 0.08);
+  --glass-blur: saturate(180%) blur(16px);
+
+  /* Semantic aliases */
+  --text-primary: var(--ink);
+  --text-secondary: var(--slate);
+  --text-body: var(--body);
+  --text-muted: var(--muted);
+  --text-on-dark: #ffffff;
+  --text-link: var(--plum);
+  --surface-page: var(--paper);
+  --surface-card: var(--paper);
+  --surface-well: var(--surface-2);
+  --surface-dark: #17141a;
+  --surface-accent: var(--plum-deep);
+  --border-default: var(--line);
+  --border-strong: var(--ink);
+}
+
+/* Optional dark mode mapped cleanly onto Valyu warm-ink tokens */
+[data-theme="dark"] {
+  --paper: #141117;
+  --surface-1: #1a161f;
+  --surface-2: #1f1b24;
+  --surface-3: #18141c;
+  --surface-4: #24202a;
+
+  --ink: #f4f2f6;
+  --ink-2: #24202a;
+  --slate: #dcd8e1;
+  --body: #bbb7c2;
+  --muted: #96919e;
+  --muted-2: #847f8c;
+  --faint: #676270;
+  --faint-2: #4e4956;
+
+  --line: #2d2833;
+  --line-soft: #26212c;
+  --line-softer: #2b2632;
+  --line-plum: #3d2e3b;
+
+  --plum: #c78fb8;
+  --plum-deep: #3c1f35;
+  --plum-muted: #c99bbe;
+  --plum-300: #87557a;
+  --plum-200: #463d4a;
+  --plum-100: #3d2d3b;
+  --plum-50: #291d27;
+
+  --glass-bg: rgba(20, 17, 23, 0.82);
+  --glass-bg-soft: rgba(20, 17, 23, 0.66);
+  --glass-border: rgba(244, 242, 246, 0.1);
+
+  --surface-dark: #0e0c11;
+}

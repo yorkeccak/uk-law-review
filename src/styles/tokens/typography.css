@@ -1,0 +1,31 @@
+/* Valyu Typography Scale */
+:root {
+  --type-display: 56px;
+  --type-h1: 42px;
+  --type-h2: 32px;
+  --type-stat: 56px;
+
+  --type-title-lg: 28px;
+  --type-title-md: 24px;
+  --type-title-sm: 20px;
+
+  --type-lead: 19px;
+  --type-body: 16px;
+  --type-body-sm: 15px;
+  --type-ui: 14.5px;
+
+  --type-label: 12px;
+  --type-label-sm: 11px;
+
+  --leading-display: 1.04;
+  --leading-head: 1.06;
+  --leading-body: 1.58;
+  --leading-lead: 1.5;
+
+  --track-display: -0.02em;
+  --track-head: -0.015em;
+  --track-stat: -0.04em;
+  --track-title: -0.02em;
+  --track-label: 0.16em;
+  --track-label-sm: 0.05em;
+}

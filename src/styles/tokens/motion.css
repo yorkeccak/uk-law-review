@@ -1,0 +1,151 @@
+/* Valyu Motion and Signature Motifs */
+:root {
+  --ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-glass: cubic-bezier(0.2, 0.7, 0.3, 1);
+  --dur-fast: 0.25s;
+  --dur-reveal: 0.65s;
+}
+
+@keyframes v-cell {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  42%,
+  58% {
+    opacity: 0.16;
+  }
+}
+
+@keyframes v-cell-bright {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  40%,
+  60% {
+    opacity: 0.42;
+  }
+}
+
+@keyframes v-scan {
+  0% {
+    transform: translateY(0%);
+  }
+  100% {
+    transform: translateY(480px);
+  }
+}
+
+@keyframes v-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(199, 224, 74, 0.55);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 9px rgba(199, 224, 74, 0);
+  }
+}
+
+@keyframes v-dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+@keyframes v-beat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes v-spark {
+  0%,
+  46% {
+    opacity: 0.45;
+    transform: scale(0.8);
+  }
+  54%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.v-grid--ink {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(23, 20, 26, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 20, 26, 0.055) 1px, transparent 1px);
+  background-size: 11.111% 16.666%;
+  pointer-events: none;
+}
+
+[data-theme="dark"] .v-grid--ink {
+  background-image:
+    linear-gradient(rgba(244, 242, 246, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(244, 242, 246, 0.06) 1px, transparent 1px);
+}
+
+.v-cell {
+  position: absolute;
+  background: var(--plum);
+  animation: v-cell 4.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.v-cell--pop {
+  position: absolute;
+  background: rgba(199, 224, 74, 0.85);
+  animation: v-cell-bright 4.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.v-scanline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(94, 52, 84, 0.35), transparent);
+  animation: v-scan 8s linear infinite;
+  pointer-events: none;
+}
+
+.v-pulse {
+  animation: v-pulse 2.4s ease-out infinite;
+}
+
+.v-flow {
+  stroke-dasharray: 5 7;
+  animation: v-dash 1.6s linear infinite;
+}
+
+.v-beat {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: v-beat 2.2s ease-in-out infinite;
+}
+
+.v-spark {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: v-spark 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v-cell,
+  .v-cell--pop,
+  .v-scanline,
+  .v-pulse,
+  .v-flow,
+  .v-beat,
+  .v-spark {
+    animation: none;
+  }
+}

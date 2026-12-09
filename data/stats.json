@@ -1,0 +1,369 @@
+{
+ "generated": "2026-12-09",
+ "corpus": {
+  "instruments": 220093,
+  "provisions_scanned": 1308963,
+  "source": "legislation.gov.uk via i.AI Lex bulk export (6 Dec 2026) and Lexifina UK mirror; every finding re-checked against live legislation.gov.uk"
+ },
+ "swarm": {
+  "statutes_read": 162,
+  "chunks": 975,
+  "reader_agents": 975,
+  "skeptic_survivors": 226,
+  "confirmed": 286
+ },
+ "detectors": {
+  "raw_flags": 76523,
+  "dangling_reference_flags": 22862,
+  "exception_shaped": 1323,
+  "exception_checked": 108,
+  "exception_confirmed": 28
+ },
+ "bills": {
+  "bills_linted": 13,
+  "instructions_checked": 2474,
+  "confirmed_errors": 144,
+  "strong": 31
+ },
+ "never_commenced": {
+  "provisions_prospective_total": 10857,
+  "acts_with_prospective": 523,
+  "provisions_in_acts_10y_plus": 4073,
+  "acts_10y_plus": 359,
+  "examples": [
+   [
+    "Carriage by Air and Road Act 1979",
+    142
+   ],
+   [
+    "Criminal Justice Act 2003",
+    229
+   ],
+   [
+    "Mental Capacity Act (Northern Ireland) 2016",
+    377
+   ],
+   [
+    "Tribunals, Courts and Enforcement Act 2007",
+    82
+   ],
+   [
+    "Commonhold and Leasehold Reform Act 2002",
+    59
+   ]
+  ],
+  "caveat": "Counts provision files marked Prospective on legislation.gov.uk among 4,375 Acts in force; includes text inserted into older Acts by later Acts. Prior work: the House of Lords Library (Law but not law) counted 480 Acts passed 1960-2020 with at least one section not fully in force, using Is It In Force?; our figure is at provision level and from the official site.",
+  "_promised_but_never_known": [
+   {
+    "provision": "Disabled Persons (Services, Consultation and Representation) Act 1986, ss.1-3",
+    "url": "https://www.legislation.gov.uk/ukpga/1986/33/section/1",
+    "note": "Right to an authorised representative for disabled people. Ministers said in 1987 and 1989 these would be commenced. 40 years later they never have been."
+   },
+   {
+    "provision": "Equality Act 2010, s.1 (socio-economic duty)",
+    "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/1",
+    "note": "In force in Scotland and Wales, never commenced in England despite a 2024 manifesto commitment."
+   },
+   {
+    "provision": "Deregulation Act 2015, ss.20-26 and Sch.7 (public rights of way)",
+    "url": "https://www.legislation.gov.uk/ukpga/2015/20/section/21",
+    "note": "Rights-of-way reforms promised by DEFRA in July 2015 and still marked prospective in December 2026."
+   }
+  ]
+ },
+ "nulls": [
+  "No SI found made after its enabling power expired (EUWA 2018 s.8, ECA 1972 s.2(2), REUL Act 2023, Coronavirus Act 2020, Trade Act 2021): ~200 SIs screened."
+ ],
+ "analytics": {
+  "ministers_vs_parliament": {
+   "description": "Textual amendments (words inserted, substituted, omitted, repealed) made to UK Public General Acts each year, split by whether the amending instrument was an Act (primary legislation) or a statutory instrument made by ministers. Source: legislation.gov.uk changes register via i.AI Lex export; excludes commencement, modification and application effects and self-amendments.",
+   "series": [
+    {
+     "year": 1990,
+     "by_acts": 304,
+     "by_sis": 15,
+     "si_share": 0.047
+    },
+    {
+     "year": 1991,
+     "by_acts": 224,
+     "by_sis": 12,
+     "si_share": 0.051
+    },
+    {
+     "year": 1992,
+     "by_acts": 461,
+     "by_sis": 9,
+     "si_share": 0.019
+    },
+    {
+     "year": 1993,
+     "by_acts": 290,
+     "by_sis": 43,
+     "si_share": 0.129
+    },
+    {
+     "year": 1994,
+     "by_acts": 5525,
+     "by_sis": 971,
+     "si_share": 0.149
+    },
+    {
+     "year": 1995,
+     "by_acts": 5733,
+     "by_sis": 1275,
+     "si_share": 0.182
+    },
+    {
+     "year": 1996,
+     "by_acts": 3942,
+     "by_sis": 1510,
+     "si_share": 0.277
+    },
+    {
+     "year": 1997,
+     "by_acts": 3459,
+     "by_sis": 693,
+     "si_share": 0.167
+    },
+    {
+     "year": 1998,
+     "by_acts": 4797,
+     "by_sis": 565,
+     "si_share": 0.105
+    },
+    {
+     "year": 1999,
+     "by_acts": 4024,
+     "by_sis": 1765,
+     "si_share": 0.305
+    },
+    {
+     "year": 2000,
+     "by_acts": 7499,
+     "by_sis": 1949,
+     "si_share": 0.206
+    },
+    {
+     "year": 2001,
+     "by_acts": 2966,
+     "by_sis": 4830,
+     "si_share": 0.62
+    },
+    {
+     "year": 2002,
+     "by_acts": 7461,
+     "by_sis": 2667,
+     "si_share": 0.263
+    },
+    {
+     "year": 2003,
+     "by_acts": 10288,
+     "by_sis": 2658,
+     "si_share": 0.205
+    },
+    {
+     "year": 2004,
+     "by_acts": 9212,
+     "by_sis": 2521,
+     "si_share": 0.215
+    },
+    {
+     "year": 2005,
+     "by_acts": 10760,
+     "by_sis": 4589,
+     "si_share": 0.299
+    },
+    {
+     "year": 2006,
+     "by_acts": 12579,
+     "by_sis": 3463,
+     "si_share": 0.216
+    },
+    {
+     "year": 2007,
+     "by_acts": 13853,
+     "by_sis": 3788,
+     "si_share": 0.215
+    },
+    {
+     "year": 2008,
+     "by_acts": 10991,
+     "by_sis": 3935,
+     "si_share": 0.264
+    },
+    {
+     "year": 2009,
+     "by_acts": 10564,
+     "by_sis": 5723,
+     "si_share": 0.351
+    },
+    {
+     "year": 2010,
+     "by_acts": 9103,
+     "by_sis": 6339,
+     "si_share": 0.411
+    },
+    {
+     "year": 2011,
+     "by_acts": 11521,
+     "by_sis": 3961,
+     "si_share": 0.256
+    },
+    {
+     "year": 2012,
+     "by_acts": 15692,
+     "by_sis": 3356,
+     "si_share": 0.176
+    },
+    {
+     "year": 2013,
+     "by_acts": 13269,
+     "by_sis": 6486,
+     "si_share": 0.328
+    },
+    {
+     "year": 2014,
+     "by_acts": 12626,
+     "by_sis": 4423,
+     "si_share": 0.259
+    },
+    {
+     "year": 2015,
+     "by_acts": 11061,
+     "by_sis": 4160,
+     "si_share": 0.273
+    },
+    {
+     "year": 2016,
+     "by_acts": 8803,
+     "by_sis": 4029,
+     "si_share": 0.314
+    },
+    {
+     "year": 2017,
+     "by_acts": 9129,
+     "by_sis": 2752,
+     "si_share": 0.232
+    },
+    {
+     "year": 2018,
+     "by_acts": 4069,
+     "by_sis": 4075,
+     "si_share": 0.5
+    },
+    {
+     "year": 2019,
+     "by_acts": 2700,
+     "by_sis": 8835,
+     "si_share": 0.766
+    },
+    {
+     "year": 2020,
+     "by_acts": 7729,
+     "by_sis": 3723,
+     "si_share": 0.325
+    },
+    {
+     "year": 2021,
+     "by_acts": 5741,
+     "by_sis": 1785,
+     "si_share": 0.237
+    },
+    {
+     "year": 2022,
+     "by_acts": 10761,
+     "by_sis": 3099,
+     "si_share": 0.224
+    },
+    {
+     "year": 2023,
+     "by_acts": 9500,
+     "by_sis": 3494,
+     "si_share": 0.269
+    },
+    {
+     "year": 2024,
+     "by_acts": 8002,
+     "by_sis": 2142,
+     "si_share": 0.211
+    },
+    {
+     "year": 2025,
+     "by_acts": 8437,
+     "by_sis": 1757,
+     "si_share": 0.172
+    }
+   ],
+   "headline": "In 2019, statutory instruments made 8,835 textual amendments to Acts of Parliament versus 2,700 made by Acts: ministers rewrote more of Parliament's Acts than Parliament did (77%), driven by Brexit preparation. Outside 2018-2019 the SI share has ranged roughly 17-41% since 2000."
+  },
+  "most_amended_instruments": [
+   {
+    "id": "ukpga/1988/1",
+    "title": "Income and Corporation Taxes Act 1988",
+    "textual_amendments": 11947
+   },
+   {
+    "id": "uksi/2011/1986",
+    "title": "The Education (Student Support) Regulations 2011",
+    "textual_amendments": 10933
+   },
+   {
+    "id": "ukpga/2000/8",
+    "title": "Financial Services and Markets Act 2000",
+    "textual_amendments": 6322
+   },
+   {
+    "id": "ukpga/2003/1",
+    "title": "Income Tax (Earnings and Pensions) Act 2003",
+    "textual_amendments": 6266
+   },
+   {
+    "id": "ukpga/2007/3",
+    "title": "Income Tax Act 2007",
+    "textual_amendments": 6099
+   },
+   {
+    "id": "ukpga/2006/46",
+    "title": "Companies Act 2006",
+    "textual_amendments": 5603
+   },
+   {
+    "id": "ukpga/2004/12",
+    "title": "Finance Act 2004",
+    "textual_amendments": 5355
+   },
+   {
+    "id": "ukpga/2009/4",
+    "title": "Corporation Tax Act 2009",
+    "textual_amendments": 5292
+   },
+   {
+    "id": "uksi/2012/1916",
+    "title": "The Human Medicines Regulations 2012",
+    "textual_amendments": 5273
+   },
+   {
+    "id": "ukpga/2002/29",
+    "title": "Proceeds of Crime Act 2002",
+    "textual_amendments": 5173
+   },
+   {
+    "id": "ukpga/2002/40",
+    "title": "Enterprise Act 2002",
+    "textual_amendments": 4881
+   },
+   {
+    "id": "uksi/1998/3132",
+    "title": "The Civil Procedure Rules 1998",
+    "textual_amendments": 4839
+   }
+  ]
+ },
+ "final_review": {
+  "reviewed": 35,
+  "survived": 30,
+  "fixed_or_known": 4,
+  "method": "two independent adversarial reviewers per finding: one legal reading, one checking whether already known or fixed (amendment papers, correction slips, commentary via Valyu search)"
+ }
+}

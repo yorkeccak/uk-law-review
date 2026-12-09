@@ -1,0 +1,7 @@
+.next
+out
+node_modules
+tsconfig.tsbuildinfo
+.env*
+.vercel
+AGENTS.md
