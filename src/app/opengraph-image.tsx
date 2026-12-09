@@ -54,7 +54,7 @@ export default async function Image() {
               textTransform: "uppercase",
             }}
           >
-            UK Statute Audit · December 2026
+            Autonomous AI Audit of UK Law
           </div>
 
           <div style={{ display: "flex", flexDirection: "column" }}>

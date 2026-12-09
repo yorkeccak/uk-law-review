@@ -12,7 +12,7 @@ import { formatCompactNumber, formatDateLong } from "@/lib/format";
 export const metadata: Metadata = {
   title: "How we did it",
   description:
-    "How AI agents audited 1.3 million UK statutory provisions and 13 Bills before Parliament, verified every finding against live official text, and what we found clean.",
+    "How autonomous AI agents audit UK statutes and Parliamentary Bills, adversarially verify every finding against live official text, and publish what checked out clean.",
 };
 
 const METHOD_SECTIONS = [

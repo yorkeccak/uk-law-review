@@ -68,11 +68,11 @@ export default function HomePage() {
         <div className="valyu-container">
           <div className="max-w-[780px]">
             <div className="valyu-eyebrow mb-4 flex flex-wrap items-center gap-2.5">
-              <span>UK Statute Audit</span>
+              <span>Autonomous UK Law Audit</span>
               <span aria-hidden="true" className="text-[var(--faint)]">
                 /
               </span>
-              <span>Verified {verifiedDate}</span>
+              <span>Updated {verifiedDate}</span>
               <span aria-hidden="true" className="text-[var(--faint)]">
                 /
               </span>
@@ -87,15 +87,14 @@ export default function HomePage() {
             </div>
 
             <h1 className="valyu-serif text-[36px] leading-[1.06] tracking-[-0.02em] text-[var(--ink)] sm:text-[50px]">
-              Verified drafting errors in UK law and live Parliamentary Bills.
+              An autonomous AI pass over UK law, finding broken statutes that need fixing.
             </h1>
 
             <p className="mt-4 text-[17px] leading-[1.58] text-[var(--body)]">
-              AI agents read {formatNumber(stats.swarm.statutes_read)} UK Acts and regulations,
-              checked the amendments in {formatNumber(stats.bills.bills_linted)} Bills before
-              Parliament, and investigated bilingual texts, official guidance and missed deadlines.
-              A second set of agents then tried to disprove every finding against
-              legislation.gov.uk and checked it had not already been reported.
+              AI agents continuously audit UK laws in force and Bills moving through Parliament for
+              drafting errors, missed safeguarding lists, botched commencements, and broken
+              cross-references. A second set of agents then tries to disprove every finding against
+              official texts on legislation.gov.uk and bills.parliament.uk before it is published.
             </p>
 
             <p className="valyu-mono mt-4 inline-block border border-[var(--line)] bg-[var(--surface-1)] px-3 py-1.5 text-[12px] uppercase tracking-[0.06em] text-[var(--plum-muted)]">
